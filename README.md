@@ -6,9 +6,7 @@
 <p align="center">
   <a href="https://imamahasane.github.io/"><b>Homepage</b></a> &nbsp;·&nbsp;
   <a href="https://scholar.google.com/citations?user=BnrvbhMAAAAJ&hl=en"><b>Google Scholar</b></a> &nbsp;·&nbsp;
-  <a href="https://imamahasane.github.io/cv/Md_Imam_Ahasan_CV.pdf"><b>CV</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/imamahasane"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:emamahasane@gmail.com"><b>emamahasane@gmail.com</b></a>
+  <a href="https://www.linkedin.com/in/imamahasane"><b>LinkedIn</b></a> &nbsp
 </p>
 
 > **I am looking for a PhD position starting in Fall 2027** in medical imaging, computer vision, or trustworthy AI. My [CV](https://imamahasane.github.io/cv/Md_Imam_Ahasan_CV.pdf) has the details, and I would be glad to hear from you at [emamahasane@gmail.com](mailto:emamahasane@gmail.com).
